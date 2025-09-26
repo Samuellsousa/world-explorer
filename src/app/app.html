@@ -1,0 +1,24 @@
+<!-- world Explorer Application -->
+<div style="min-height: 100vh; background-color: #f9fafb; display: flex; flex-direction: column;">
+  <!-- Header -->
+  <app-header></app-header>
+  
+  <!-- Main Content -->
+  <main style="flex: 1;">
+    <router-outlet></router-outlet>
+  </main>
+  
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p>
+        © 2024 world Explorer. Desenvolvido por 
+        <span class="author-name">Samuel Gonçalves de Sousa</span>
+      </p>
+      <p>
+        Dados fornecidos pela API REST Countries
+      </p>
+    </div>
+  </footer>
+</div>
+
